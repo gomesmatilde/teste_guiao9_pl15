@@ -39,7 +39,7 @@ public class QueTensDeConquistar {
     public static void poesAsCenasSemNadaParaTemer() {
         // TODO: A versao sem argumentos usa o modo lento, pensado so para depurar. Quem chama
         // deve usar rapido = true.
-        poesAsCenasSemNadaParaTemer(false);
+        poesAsCenasSemNadaParaTemer(true);
     }
 
     public static void poesAsCenasSemNadaParaTemer(boolean rapido) {
@@ -63,9 +63,9 @@ public class QueTensDeConquistar {
         // NOTA: Esta espera serve para simular uma carga muito grande.
         // Remover quando os testes de carga acabarem. Senão o programa fica
         // muito lento.
-        long fim = System.nanoTime() + 5000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
+        //long fim = System.nanoTime() + 5000 * 1_000_000L;
+        //while (System.nanoTime() < fim) {
             // espera ativa
-        }
+        //}
     }
 }

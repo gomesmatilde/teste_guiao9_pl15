@@ -10,7 +10,7 @@ public class QueNaoPodesQuebrar {
     public static void oDesfacinadoOficioDaVitoria() {
         // Atenção: Sem argumentos, corre em modo lento, que so serve para depuracao. Quem chama deve usar
         // rapido = true...
-        oDesfacinadoOficioDaVitoria(false);
+        oDesfacinadoOficioDaVitoria(true);
     }
 
     public static void oDesfacinadoOficioDaVitoria(boolean rapido) {
